@@ -11,7 +11,7 @@ data/*
 /ops/runtime/
 /mlruns/
 
-# 지원 공고 원문, 개인 참고 자료, 작업 노트 (공개 저장소에 넣지 않음)
+# 개인 참고 자료와 작업 노트 (공개 저장소에 넣지 않음)
 task.txt
 references/
 notes/
